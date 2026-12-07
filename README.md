@@ -1,7 +1,8 @@
 # coding-agent-otel
 
-A local kit for one blog post: **"Same prompt, three agents: what Claude Code, Codex
-and Qwen Code actually send over OTel"**.
+A local kit for two blog posts: [One standard, three dialects](https://spencerclark.dev/blog/one-standard-three-dialects/),
+on what Claude Code, Codex and Qwen Code send over OpenTelemetry, and
+[Lost in translation](https://spencerclark.dev/blog/lost-in-translation/), which sends the same data to Jaeger and Logfire.
 
 It runs one OpenTelemetry Collector on your machine, points Claude Code, Codex CLI and
 Qwen Code at it, gives all three the same small coding task, and keeps every raw OTLP
